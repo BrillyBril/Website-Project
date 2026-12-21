@@ -1,16 +1,5 @@
-👋 Hello there! Welcome to the Replays' Website Project.
+# Website Project
 
-For quick reference, I go by the alias replays. Thanks for checking out this repository!
+My old personal site, from when I went by Replays. It's PHP, HTML, CSS and a bit of JavaScript.
 
-🌐 Project Overview:
-This website is designed to provide users with information and showcase the contact details of the website owner.
-
-🚀 Technologies Used:
-
-- PHP
-- HTML
-- CSS
-- JavaScript
-
-Feel free to explore the code and don't hesitate to reach out if you have any questions or suggestions!
-
+The home page shows your public IP and links to my socials. There's also an IP lookup page and some unfinished pages for DDoS packet captures.
